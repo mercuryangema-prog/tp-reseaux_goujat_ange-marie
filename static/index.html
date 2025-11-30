@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compteur Interactif</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Compteur Interactif</h1>
+        
+        <div class="counter-display">
+            <span id="counterValue">0</span>
+        </div>
+        
+        <div class="button-group">
+            <button id="decrementBtn" class="btn btn-minus">-</button>
+            <button id="incrementBtn" class="btn btn-plus">+</button>
+        </div>
+        
+        <div class="mode-selector">
+            <h3>Mode de mise à jour :</h3>
+            <label>
+                <input type="radio" name="mode" value="ajax" checked>
+                AJAX simple (pas de synchronisation)
+            </label>
+            <label>
+                <input type="radio" name="mode" value="polling">
+                Polling (vérification toutes les 5s)
+            </label>
+            <label>
+                <input type="radio" name="mode" value="websocket">
+                WebSocket (temps réel)
+            </label>
+        </div>
+        
+        <div class="status">
+            <span id="statusText">Mode: AJAX simple</span>
+        </div>
+    </div>
+    
+    <script src="/static/script.js"></script>
+</body>
+</html>
